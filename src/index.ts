@@ -1,11 +1,9 @@
 import { payment } from "./payment";
-import { token } from "./token";
-import { amm } from "./amm";
+import { tokens } from "./tokens";
 
 async function main() {
     await payment();
-    // await token();
-    // await amm();
+    await tokens();
 }
 
 main();
